@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW — Bästa Bilarna</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== SPLASH SCREEN ===== -->
+  <div id="splash">
+    <div class="splash-glow"></div>
+    <div class="splash-logo">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle class="logo-ring" cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="4"/>
+        <circle cx="100" cy="100" r="80" fill="none" stroke="var(--bmw-white)" stroke-width="2" opacity=".3"/>
+        <path class="logo-quarter" d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path class="logo-quarter" d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+        <path class="logo-quarter" d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path class="logo-quarter" d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+      </svg>
+      <div class="splash-text">BMW</div>
+    </div>
+  </div>
+
+  <!-- ===== PAGE TRANSITION ===== -->
+  <div id="pageTransition">
+    <svg class="mini-logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="4"/>
+      <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+      <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+      <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+      <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+    </svg>
+    <span class="transition-text">LADDAR</span>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="mainNav">
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="5"/>
+        <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+        <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+      </svg>
+      <span>BMW</span>
+    </a>
+    <button class="nav-hamburger" aria-label="Meny"><span></span><span></span><span></span></button>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link" data-page="index.html">Hem</a>
+      <a href="history.html" class="nav-link" data-page="history.html">Historia</a>
+      <a href="best.html" class="nav-link" data-page="best.html">Bästa Bilarna</a>
+      <a href="fastest.html" class="nav-link" data-page="fastest.html">Snabbast</a>
+      <a href="mpower.html" class="nav-link" data-page="mpower.html">M Power</a>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <div class="particles-bg"></div>
+    <p class="section-subtitle">Legender På Fyra Hjul</p>
+    <h1 class="section-title">Bästa BMW-Bilarna</h1>
+    <div class="section-divider"></div>
+    <p>Från den klassiska 2002 Turbo till moderna M5 CS — dessa är bilarna som definierat BMW och förändrat bilvärlden för alltid.</p>
+  </div>
+
+  <!-- ===== 3D CAR CAROUSEL ===== -->
+  <div class="best-section">
+    <div class="showcase-3d">
+      <div class="car-carousel" id="carCarousel">
+        <div class="carousel-car active">
+          <svg class="car-emoji" viewBox="0 0 120 60" width="240" height="120">
+            <defs><linearGradient id="cg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2d5a8e"/><stop offset="100%" stop-color="#0066B1"/></linearGradient></defs>
+            <path d="M10 40 Q10 30 25 28 L40 22 Q50 12 65 10 Q80 8 90 14 L100 22 Q110 28 112 35 L112 42 Q112 44 110 44 L12 44 Q10 44 10 42Z" fill="url(#cg1)"/>
+            <path d="M42 23 Q52 14 65 12 Q78 10 87 15 L95 22 Q88 26 65 27 Q48 27 42 23Z" fill="#1a3050"/>
+            <circle cx="32" cy="44" r="9" fill="#222"/><circle cx="32" cy="44" r="6" fill="#333" stroke="#555" stroke-width=".5"/><circle cx="32" cy="44" r="2" fill="#666"/>
+            <circle cx="90" cy="44" r="9" fill="#222"/><circle cx="90" cy="44" r="6" fill="#333" stroke="#555" stroke-width=".5"/><circle cx="90" cy="44" r="2" fill="#666"/>
+            <rect x="14" y="38" width="4" height="1" rx=".5" fill="#DA020E"/>
+            <circle cx="108" cy="35" r="2" fill="#1C8FE0" opacity=".8"/>
+          </svg>
+          <h3>BMW E30 M3</h3>
+          <p style="color:var(--bmw-silver);font-size:.9rem">Rallylegendens favorit</p>
+        </div>
+        <div class="carousel-car">
+          <svg class="car-emoji" viewBox="0 0 120 60" width="240" height="120">
+            <defs><linearGradient id="cg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1a1a"/><stop offset="100%" stop-color="#333"/></linearGradient></defs>
+            <path d="M8 40 Q8 28 22 25 L38 18 Q48 8 62 6 Q82 4 92 10 L105 20 Q115 28 115 38 L115 42 Q115 44 113 44 L10 44 Q8 44 8 42Z" fill="url(#cg2)"/>
+            <path d="M40 19 Q50 10 62 8 Q80 6 90 11 L100 20 Q90 24 62 25 Q46 25 40 19Z" fill="#0a1520"/>
+            <circle cx="30" cy="44" r="10" fill="#111"/><circle cx="30" cy="44" r="7" fill="#222" stroke="#444" stroke-width=".5"/><circle cx="30" cy="44" r="2.5" fill="#555"/>
+            <circle cx="92" cy="44" r="10" fill="#111"/><circle cx="92" cy="44" r="7" fill="#222" stroke="#444" stroke-width=".5"/><circle cx="92" cy="44" r="2.5" fill="#555"/>
+            <rect x="12" y="36" width="4" height="1.5" rx=".5" fill="#DA020E"/>
+            <path d="M110 32 Q115 30 115 36 L112 38Z" fill="#FFA500" opacity=".8"/>
+          </svg>
+          <h3>BMW E46 M3</h3>
+          <p style="color:var(--bmw-silver);font-size:.9rem">Den perfekta balansen</p>
+        </div>
+        <div class="carousel-car">
+          <svg class="car-emoji" viewBox="0 0 120 60" width="240" height="120">
+            <defs><linearGradient id="cg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f0f0f0"/><stop offset="100%" stop-color="#d0d0d0"/></linearGradient></defs>
+            <path d="M8 40 Q8 28 20 24 L36 16 Q46 6 60 4 Q80 2 94 8 L108 18 Q118 26 118 38 L118 42 Q118 44 116 44 L10 44 Q8 44 8 42Z" fill="url(#cg3)"/>
+            <path d="M38 17 Q48 8 60 6 Q78 4 92 9 L104 18 Q92 22 60 23 Q44 23 38 17Z" fill="#a0b0c0"/>
+            <circle cx="28" cy="44" r="10" fill="#222"/><circle cx="28" cy="44" r="7" fill="#333" stroke="#555" stroke-width=".5"/><circle cx="28" cy="44" r="2.5" fill="#666"/>
+            <circle cx="94" cy="44" r="10" fill="#222"/><circle cx="94" cy="44" r="7" fill="#333" stroke="#555" stroke-width=".5"/><circle cx="94" cy="44" r="2.5" fill="#666"/>
+            <rect x="12" y="36" width="4" height="1.5" rx=".5" fill="#DA020E"/>
+            <path d="M114 30 Q118 28 118 36 L114 38Z" fill="#1C8FE0" opacity=".8"/>
+          </svg>
+          <h3>BMW M5 CS</h3>
+          <p style="color:var(--bmw-silver);font-size:.9rem">Supersedanen</p>
+        </div>
+        <div class="carousel-car">
+          <svg class="car-emoji" viewBox="0 0 120 60" width="240" height="120">
+            <defs><linearGradient id="cg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#004A80"/><stop offset="100%" stop-color="#0066B1"/></linearGradient></defs>
+            <path d="M6 38 Q6 26 18 22 L34 14 Q44 4 58 2 Q78 0 94 6 L110 16 Q120 24 120 36 L120 42 Q120 44 118 44 L8 44 Q6 44 6 42Z" fill="url(#cg4)"/>
+            <path d="M36 15 Q46 6 58 4 Q76 2 92 7 L106 16 Q94 20 58 21 Q42 21 36 15Z" fill="#002040" opacity=".8"/>
+            <circle cx="26" cy="44" r="10" fill="#111"/><circle cx="26" cy="44" r="7" fill="#222" stroke="#444" stroke-width=".5"/><circle cx="26" cy="44" r="2.5" fill="#555"/>
+            <circle cx="96" cy="44" r="10" fill="#111"/><circle cx="96" cy="44" r="7" fill="#222" stroke="#444" stroke-width=".5"/><circle cx="96" cy="44" r="2.5" fill="#555"/>
+            <rect x="10" y="34" width="5" height="2" rx="1" fill="#DA020E"/>
+            <path d="M116 28 Q120 26 120 34 L116 36Z" fill="#1C8FE0" opacity=".9"/>
+          </svg>
+          <h3>BMW M8 Competition</h3>
+          <p style="color:var(--bmw-silver);font-size:.9rem">Gran Turismo-mästaren</p>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" onclick="prevCar()">&#8592;</button>
+        <button class="carousel-btn" onclick="nextCar()">&#8594;</button>
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+
+    <!-- ===== CAR CARDS ===== -->
+    <div class="cars-grid">
+      <div class="car-card" data-anim>
+        <div class="car-card-image-wrap">
+          <div class="car-card-image">
+            <svg viewBox="0 0 100 50" width="180" height="90">
+              <path d="M8 35 Q8 25 18 22 L30 16 Q38 8 50 6 Q68 4 78 10 L88 18 Q95 24 95 34 L95 38 Q95 40 93 40 L10 40 Q8 40 8 38Z" fill="#0066B1"/>
+              <path d="M32 17 Q40 10 50 8 Q66 6 76 11 L85 18 Q74 22 50 23 Q36 23 32 17Z" fill="#002040"/>
+              <circle cx="24" cy="40" r="7" fill="#222"/><circle cx="24" cy="40" r="4.5" fill="#333"/>
+              <circle cx="78" cy="40" r="7" fill="#222"/><circle cx="78" cy="40" r="4.5" fill="#333"/>
+            </svg>
+          </div>
+          <div class="car-card-glow"></div>
+        </div>
+        <div class="car-card-info">
+          <span class="car-card-badge">Legend</span>
+          <h3>BMW 2002 Turbo</h3>
+          <p>Den bil som startade allt. Europas första turbobil i serieproduktion och grunden för BMW:s sportiga identitet.</p>
+          <div class="car-specs">
+            <div class="car-spec"><div class="car-spec-value">170</div><div class="car-spec-label">Hästkrafter</div></div>
+            <div class="car-spec"><div class="car-spec-value">1973</div><div class="car-spec-label">Årtal</div></div>
+            <div class="car-spec"><div class="car-spec-value">7.0s</div><div class="car-spec-label">0-100</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card" data-anim>
+        <div class="car-card-image-wrap">
+          <div class="car-card-image">
+            <svg viewBox="0 0 100 50" width="180" height="90">
+              <path d="M8 35 Q8 24 16 20 L28 14 Q36 5 50 3 Q70 1 82 8 L92 16 Q98 22 98 34 L98 38 Q98 40 96 40 L10 40 Q8 40 8 38Z" fill="#1a1a1a"/>
+              <path d="M30 15 Q38 7 50 5 Q68 3 80 9 L90 17 Q78 21 50 22 Q34 22 30 15Z" fill="#0a0a0a"/>
+              <circle cx="24" cy="40" r="8" fill="#111"/><circle cx="24" cy="40" r="5" fill="#222"/>
+              <circle cx="80" cy="40" r="8" fill="#111"/><circle cx="80" cy="40" r="5" fill="#222"/>
+            </svg>
+          </div>
+          <div class="car-card-glow"></div>
+        </div>
+        <div class="car-card-info">
+          <span class="car-card-badge">Ikon</span>
+          <h3>BMW E39 M5</h3>
+          <p>Ofta kallad den bästa sedanen någonsin. V8-motor, perfekt balans och tidlös design som fortfarande imponerar.</p>
+          <div class="car-specs">
+            <div class="car-spec"><div class="car-spec-value">400</div><div class="car-spec-label">Hästkrafter</div></div>
+            <div class="car-spec"><div class="car-spec-value">1998</div><div class="car-spec-label">Årtal</div></div>
+            <div class="car-spec"><div class="car-spec-value">5.3s</div><div class="car-spec-label">0-100</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card" data-anim>
+        <div class="car-card-image-wrap">
+          <div class="car-card-image">
+            <svg viewBox="0 0 100 50" width="180" height="90">
+              <path d="M6 34 Q6 22 16 18 L28 12 Q38 3 52 1 Q72 0 84 6 L96 14 Q102 22 102 34 L102 38 Q102 40 100 40 L8 40 Q6 40 6 38Z" fill="#DA020E"/>
+              <path d="M30 13 Q40 5 52 3 Q70 1 82 7 L93 15 Q80 19 52 20 Q34 20 30 13Z" fill="#600008"/>
+              <circle cx="22" cy="40" r="8" fill="#111"/><circle cx="22" cy="40" r="5.5" fill="#222"/>
+              <circle cx="82" cy="40" r="8" fill="#111"/><circle cx="82" cy="40" r="5.5" fill="#222"/>
+            </svg>
+          </div>
+          <div class="car-card-glow"></div>
+        </div>
+        <div class="car-card-info">
+          <span class="car-card-badge">Superbil</span>
+          <h3>BMW M1</h3>
+          <p>BMW:s enda riktiga mittmotorsuperbil. Designad av Giugiaro, racingklar från fabrik och otroligt sällsynt med bara 453 exemplar.</p>
+          <div class="car-specs">
+            <div class="car-spec"><div class="car-spec-value">277</div><div class="car-spec-label">Hästkrafter</div></div>
+            <div class="car-spec"><div class="car-spec-value">1978</div><div class="car-spec-label">Årtal</div></div>
+            <div class="car-spec"><div class="car-spec-value">5.6s</div><div class="car-spec-label">0-100</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card" data-anim>
+        <div class="car-card-image-wrap">
+          <div class="car-card-image">
+            <svg viewBox="0 0 100 50" width="180" height="90">
+              <path d="M6 34 Q6 22 16 18 L30 12 Q40 3 54 1 Q74 0 86 6 L98 14 Q104 22 104 34 L104 38 Q104 40 102 40 L8 40 Q6 40 6 38Z" fill="#2a2a2a"/>
+              <path d="M32 13 Q42 5 54 3 Q72 1 84 7 L95 15 Q82 19 54 20 Q36 20 32 13Z" fill="#111"/>
+              <circle cx="22" cy="40" r="8" fill="#111"/><circle cx="22" cy="40" r="5.5" fill="#222"/>
+              <circle cx="84" cy="40" r="8" fill="#111"/><circle cx="84" cy="40" r="5.5" fill="#222"/>
+            </svg>
+          </div>
+          <div class="car-card-glow"></div>
+        </div>
+        <div class="car-card-info">
+          <span class="car-card-badge">Modern Klassiker</span>
+          <h3>BMW E46 M3 CSL</h3>
+          <p>Lättad, skärpt och kompromisslös. CSL-versionen av E46 M3 är den ultimata förarens bil — kolfibertak, manuell låda och ren körglädje.</p>
+          <div class="car-specs">
+            <div class="car-spec"><div class="car-spec-value">360</div><div class="car-spec-label">Hästkrafter</div></div>
+            <div class="car-spec"><div class="car-spec-value">2003</div><div class="car-spec-label">Årtal</div></div>
+            <div class="car-spec"><div class="car-spec-value">4.9s</div><div class="car-spec-label">0-100</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card" data-anim>
+        <div class="car-card-image-wrap">
+          <div class="car-card-image">
+            <svg viewBox="0 0 100 50" width="180" height="90">
+              <path d="M5 34 Q5 20 18 16 L32 10 Q42 2 56 0 Q78 -1 90 6 L102 14 Q108 22 108 34 L108 38 Q108 40 106 40 L7 40 Q5 40 5 38Z" fill="#0066B1"/>
+              <path d="M34 11 Q44 3 56 1 Q76 0 88 7 L99 15 Q86 19 56 20 Q38 20 34 11Z" fill="#002855"/>
+              <circle cx="22" cy="40" r="9" fill="#111"/><circle cx="22" cy="40" r="6" fill="#222"/>
+              <circle cx="88" cy="40" r="9" fill="#111"/><circle cx="88" cy="40" r="6" fill="#222"/>
+            </svg>
+          </div>
+          <div class="car-card-glow"></div>
+        </div>
+        <div class="car-card-info">
+          <span class="car-card-badge">Framtid</span>
+          <h3>BMW i8</h3>
+          <p>Plug-in-hybridsuperbilen som visade att BMW menar allvar med framtiden. Fjärilsdörrar, futuristisk design och otrolig bränsleekonomi för en sportbil.</p>
+          <div class="car-specs">
+            <div class="car-spec"><div class="car-spec-value">374</div><div class="car-spec-label">Hästkrafter</div></div>
+            <div class="car-spec"><div class="car-spec-value">2014</div><div class="car-spec-label">Årtal</div></div>
+            <div class="car-spec"><div class="car-spec-value">4.4s</div><div class="car-spec-label">0-100</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card" data-anim>
+        <div class="car-card-image-wrap">
+          <div class="car-card-image">
+            <svg viewBox="0 0 100 50" width="180" height="90">
+              <path d="M5 34 Q5 20 18 16 L32 10 Q42 2 56 0 Q78 -1 90 6 L102 14 Q108 22 108 34 L108 38 Q108 40 106 40 L7 40 Q5 40 5 38Z" fill="#f0f0f0"/>
+              <path d="M34 11 Q44 3 56 1 Q76 0 88 7 L99 15 Q86 19 56 20 Q38 20 34 11Z" fill="#a0b0c0"/>
+              <circle cx="22" cy="40" r="9" fill="#111"/><circle cx="22" cy="40" r="6" fill="#222"/>
+              <circle cx="88" cy="40" r="9" fill="#111"/><circle cx="88" cy="40" r="6" fill="#222"/>
+            </svg>
+          </div>
+          <div class="car-card-glow"></div>
+        </div>
+        <div class="car-card-info">
+          <span class="car-card-badge">Monster</span>
+          <h3>BMW M5 CS (F90)</h3>
+          <p>635 hästkrafter, fyrhjulsdrift och den snabbaste M-sedanen någonsin. En ulv i fårakläder med Nürburgring-rekord som bevis.</p>
+          <div class="car-specs">
+            <div class="car-spec"><div class="car-spec-value">635</div><div class="car-spec-label">Hästkrafter</div></div>
+            <div class="car-spec"><div class="car-spec-value">2022</div><div class="car-spec-label">Årtal</div></div>
+            <div class="car-spec"><div class="car-spec-value">3.0s</div><div class="car-spec-label">0-100</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <svg viewBox="0 0 200 200" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="5"/>
+            <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+            <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+            <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+            <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+          </svg>
+          <span style="font-family:'Bebas Neue';font-size:1.2rem;letter-spacing:.4rem">BMW</span>
+        </div>
+        <p>Sheer Driving Pleasure. Sedan 1916 har vi skapat bilar för dem som älskar att köra.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Utforska</h4>
+        <a href="index.html" class="nav-link" data-page="index.html">Hem</a>
+        <a href="history.html" class="nav-link" data-page="history.html">Historia</a>
+        <a href="fastest.html" class="nav-link" data-page="fastest.html">Snabbast</a>
+        <a href="mpower.html" class="nav-link" data-page="mpower.html">M Power</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 BMW Fan Page — Skapad med passion. Ej affilierad med BMW AG.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

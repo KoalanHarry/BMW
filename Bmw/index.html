@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW — The Ultimate Driving Machine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== SPLASH SCREEN ===== -->
+  <div id="splash">
+    <div class="splash-glow"></div>
+    <div class="splash-logo">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle class="logo-ring" cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="4"/>
+        <circle cx="100" cy="100" r="80" fill="none" stroke="var(--bmw-white)" stroke-width="2" opacity=".3"/>
+        <path class="logo-quarter" d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path class="logo-quarter" d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+        <path class="logo-quarter" d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path class="logo-quarter" d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+      </svg>
+      <div class="splash-text">BMW</div>
+    </div>
+  </div>
+
+  <!-- ===== PAGE TRANSITION ===== -->
+  <div id="pageTransition">
+    <svg class="mini-logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="4"/>
+      <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+      <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+      <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+      <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+    </svg>
+    <span class="transition-text">LADDAR</span>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="mainNav">
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="5"/>
+        <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+        <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+      </svg>
+      <span>BMW</span>
+    </a>
+    <button class="nav-hamburger" aria-label="Meny">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link" data-page="index.html">Hem</a>
+      <a href="history.html" class="nav-link" data-page="history.html">Historia</a>
+      <a href="best.html" class="nav-link" data-page="best.html">Bästa Bilarna</a>
+      <a href="fastest.html" class="nav-link" data-page="fastest.html">Snabbast</a>
+      <a href="mpower.html" class="nav-link" data-page="mpower.html">M Power</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="particles-bg"></div>
+    <div class="hero-content">
+      <p class="section-subtitle">Bayerische Motoren Werke</p>
+      <h1 class="section-title">THE ULTIMATE<br>DRIVING<br>MACHINE</h1>
+      <p>Sedan 1916 har BMW definierat vad det innebär att köra. Innovation, prestanda och lyx i varje detalj — från ikoniska motorer till banbrytande design.</p>
+      <a href="history.html" class="hero-cta nav-link" data-page="history.html">
+        Utforska Historien
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-value" data-count="108" data-suffix="+">0</div>
+          <div class="hero-stat-label">År av innovation</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value" data-count="2500000" data-suffix="+">0</div>
+          <div class="hero-stat-label">Bilar per år</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value" data-count="31" data-suffix="">0</div>
+          <div class="hero-stat-label">Modeller</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-car-wrap">
+      <div class="car-stage">
+        <div class="car-3d">
+          <svg class="car-image" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1a3a5c"/>
+                <stop offset="40%" stop-color="#0066B1"/>
+                <stop offset="100%" stop-color="#004A80"/>
+              </linearGradient>
+              <linearGradient id="windowGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1C8FE0"/>
+                <stop offset="100%" stop-color="#0A1628"/>
+              </linearGradient>
+              <linearGradient id="wheelGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#333"/>
+                <stop offset="100%" stop-color="#111"/>
+              </linearGradient>
+              <filter id="carGlow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <path d="M120 260 Q120 220 180 210 L280 190 Q320 140 420 130 Q520 120 560 130 L620 155 Q680 175 700 210 Q720 230 720 260 L720 280 Q720 290 710 290 L130 290 Q120 290 120 280Z" fill="url(#bodyGrad)" filter="url(#carGlow)"/>
+            <path d="M290 195 Q330 150 420 140 Q510 132 555 140 L600 158 Q610 165 600 180 L580 195 Q510 200 420 200 Q350 200 290 195Z" fill="url(#windowGrad)" opacity=".9"/>
+            <line x1="460" y1="140" x2="455" y2="198" stroke="#0A0A0A" stroke-width="4"/>
+            <path d="M695 220 Q720 215 720 240 L710 250 Q700 240 695 230Z" fill="#1C8FE0" opacity=".9"/>
+            <circle cx="708" cy="232" r="5" fill="#fff" opacity=".8"/>
+            <path d="M130 230 Q120 225 125 250 L140 260 Q135 245 130 230Z" fill="#DA020E" opacity=".8"/>
+            <path d="M420 195 L415 270" stroke="rgba(255,255,255,.1)" stroke-width="1" fill="none"/>
+            <ellipse cx="680" cy="252" rx="18" ry="22" fill="#111" stroke="#444" stroke-width="1.5"/>
+            <ellipse cx="650" cy="252" rx="18" ry="22" fill="#111" stroke="#444" stroke-width="1.5"/>
+            <line x1="680" y1="232" x2="680" y2="272" stroke="#333" stroke-width="1"/>
+            <line x1="650" y1="232" x2="650" y2="272" stroke="#333" stroke-width="1"/>
+            <circle cx="240" cy="290" r="42" fill="url(#wheelGrad)"/>
+            <circle cx="240" cy="290" r="30" fill="#222" stroke="#444" stroke-width="2"/>
+            <circle cx="240" cy="290" r="10" fill="#555"/>
+            <g stroke="#444" stroke-width="2">
+              <line x1="240" y1="260" x2="240" y2="280"/><line x1="240" y1="300" x2="240" y2="320"/>
+              <line x1="210" y1="290" x2="230" y2="290"/><line x1="250" y1="290" x2="270" y2="290"/>
+              <line x1="219" y1="269" x2="233" y2="283"/><line x1="247" y1="297" x2="261" y2="311"/>
+              <line x1="261" y1="269" x2="247" y2="283"/><line x1="233" y1="297" x2="219" y2="311"/>
+            </g>
+            <circle cx="600" cy="290" r="42" fill="url(#wheelGrad)"/>
+            <circle cx="600" cy="290" r="30" fill="#222" stroke="#444" stroke-width="2"/>
+            <circle cx="600" cy="290" r="10" fill="#555"/>
+            <g stroke="#444" stroke-width="2">
+              <line x1="600" y1="260" x2="600" y2="280"/><line x1="600" y1="300" x2="600" y2="320"/>
+              <line x1="570" y1="290" x2="590" y2="290"/><line x1="610" y1="290" x2="630" y2="290"/>
+              <line x1="579" y1="269" x2="593" y2="283"/><line x1="607" y1="297" x2="621" y2="311"/>
+              <line x1="621" y1="269" x2="607" y2="283"/><line x1="593" y1="297" x2="579" y2="311"/>
+            </g>
+            <path d="M180 240 Q300 235 500 237 Q650 238 700 240" stroke="rgba(255,255,255,.08)" stroke-width="1" fill="none"/>
+            <rect x="160" y="248" width="25" height="2" fill="#0066B1" rx="1"/>
+            <rect x="160" y="251" width="25" height="2" fill="#DA020E" rx="1"/>
+            <rect x="160" y="254" width="25" height="2" fill="#EB7600" rx="1"/>
+            <ellipse cx="420" cy="340" rx="280" ry="12" fill="rgba(0,102,177,.08)"/>
+          </svg>
+        </div>
+        <div class="car-shadow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <svg viewBox="0 0 200 200" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="5"/>
+            <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+            <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+            <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+            <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+          </svg>
+          <span style="font-family:'Bebas Neue';font-size:1.2rem;letter-spacing:.4rem">BMW</span>
+        </div>
+        <p>Sheer Driving Pleasure. Sedan 1916 har vi skapat bilar för dem som älskar att köra.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Modeller</h4>
+        <a href="best.html" class="nav-link" data-page="best.html">M3 / M4</a>
+        <a href="best.html" class="nav-link" data-page="best.html">M5</a>
+        <a href="best.html" class="nav-link" data-page="best.html">M8</a>
+      </div>
+      <div class="footer-col">
+        <h4>Utforska</h4>
+        <a href="history.html" class="nav-link" data-page="history.html">Historia</a>
+        <a href="fastest.html" class="nav-link" data-page="fastest.html">Prestanda</a>
+        <a href="mpower.html" class="nav-link" data-page="mpower.html">M Power</a>
+      </div>
+      <div class="footer-col">
+        <h4>BMW Online</h4>
+        <a href="#">BMW.se</a>
+        <a href="#">BMW M</a>
+        <a href="#">BMW i</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 BMW Fan Page — Skapad med passion. Ej affilierad med BMW AG.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

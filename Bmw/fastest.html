@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW — Snabbaste Bilarna</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== SPLASH SCREEN ===== -->
+  <div id="splash">
+    <div class="splash-glow"></div>
+    <div class="splash-logo">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle class="logo-ring" cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="4"/>
+        <circle cx="100" cy="100" r="80" fill="none" stroke="var(--bmw-white)" stroke-width="2" opacity=".3"/>
+        <path class="logo-quarter" d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path class="logo-quarter" d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+        <path class="logo-quarter" d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path class="logo-quarter" d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+      </svg>
+      <div class="splash-text">BMW</div>
+    </div>
+  </div>
+
+  <!-- ===== PAGE TRANSITION ===== -->
+  <div id="pageTransition">
+    <svg class="mini-logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="4"/>
+      <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+      <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+      <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+      <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+    </svg>
+    <span class="transition-text">LADDAR</span>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="mainNav">
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="5"/>
+        <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+        <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+      </svg>
+      <span>BMW</span>
+    </a>
+    <button class="nav-hamburger" aria-label="Meny"><span></span><span></span><span></span></button>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link" data-page="index.html">Hem</a>
+      <a href="history.html" class="nav-link" data-page="history.html">Historia</a>
+      <a href="best.html" class="nav-link" data-page="best.html">Bästa Bilarna</a>
+      <a href="fastest.html" class="nav-link" data-page="fastest.html">Snabbast</a>
+      <a href="mpower.html" class="nav-link" data-page="mpower.html">M Power</a>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <div class="particles-bg"></div>
+    <p class="section-subtitle">Ren Hastighet</p>
+    <h1 class="section-title">Snabbaste BMW Någonsin</h1>
+    <div class="section-divider"></div>
+    <p>Från Autobahn-missiler till Nürburgring-rekord. Dessa BMW:ar har toppat fartmätaren och skrivit historia med ren prestanda.</p>
+  </div>
+
+  <!-- ===== SPEED RANKINGS ===== -->
+  <div class="fastest-section">
+    <div class="speed-list">
+      <div class="speed-item" data-anim>
+        <div class="speed-rank">01</div>
+        <div class="speed-info">
+          <h3>BMW McLaren F1</h3>
+          <p>BMW:s legendariska S70/2 V12-motor i världens snabbaste bil 1998 — ett mästerverk av ingenjörskonst</p>
+          <div class="speed-bar"><div class="speed-bar-fill" style="--speed:100%"></div></div>
+        </div>
+        <div class="speed-value">386 km/h</div>
+      </div>
+
+      <div class="speed-item" data-anim>
+        <div class="speed-rank">02</div>
+        <div class="speed-info">
+          <h3>BMW M4 CSL</h3>
+          <p>550 hk rak sexa, lättad med 100 kg — skapad för banan med begränsad upplaga</p>
+          <div class="speed-bar"><div class="speed-bar-fill" style="--speed:80%"></div></div>
+        </div>
+        <div class="speed-value">307 km/h</div>
+      </div>
+
+      <div class="speed-item" data-anim>
+        <div class="speed-rank">03</div>
+        <div class="speed-info">
+          <h3>BMW M5 CS (F90)</h3>
+          <p>635 hk tvillingturbo V8 — den mest kraftfulla M-sedanen i serieproduktion</p>
+          <div class="speed-bar"><div class="speed-bar-fill" style="--speed:79%"></div></div>
+        </div>
+        <div class="speed-value">305 km/h</div>
+      </div>
+
+      <div class="speed-item" data-anim>
+        <div class="speed-rank">04</div>
+        <div class="speed-info">
+          <h3>BMW M8 Competition</h3>
+          <p>625 hk V8 biturbo, 0-100 på 3.0 sekunder — Gran Turismo-perfektion</p>
+          <div class="speed-bar"><div class="speed-bar-fill" style="--speed:79%"></div></div>
+        </div>
+        <div class="speed-value">305 km/h</div>
+      </div>
+
+      <div class="speed-item" data-anim>
+        <div class="speed-rank">05</div>
+        <div class="speed-info">
+          <h3>BMW XM Label Red</h3>
+          <p>748 hk hybrid V8 — det mest kraftfulla M-fordonet som någonsin tillverkats</p>
+          <div class="speed-bar"><div class="speed-bar-fill" style="--speed:75%"></div></div>
+        </div>
+        <div class="speed-value">290 km/h</div>
+      </div>
+
+      <div class="speed-item" data-anim>
+        <div class="speed-rank">06</div>
+        <div class="speed-info">
+          <h3>BMW M3 CS (G80)</h3>
+          <p>550 hk rak sexa, perfekt viktfördelning och en sedan som utmanar superbilarna</p>
+          <div class="speed-bar"><div class="speed-bar-fill" style="--speed:73%"></div></div>
+        </div>
+        <div class="speed-value">280 km/h</div>
+      </div>
+
+      <div class="speed-item" data-anim>
+        <div class="speed-rank">07</div>
+        <div class="speed-info">
+          <h3>BMW i8</h3>
+          <p>Plug-in-hybrid med 374 hk — bevisade att elektricitet och hastighet hör ihop</p>
+          <div class="speed-bar"><div class="speed-bar-fill" style="--speed:65%"></div></div>
+        </div>
+        <div class="speed-value">250 km/h</div>
+      </div>
+    </div>
+
+    <!-- ===== COMPARISON TABLE ===== -->
+    <h2 style="text-align:center;font-family:'Bebas Neue',sans-serif;font-size:2.5rem;letter-spacing:.2rem;margin-top:5rem;margin-bottom:.5rem">Jämförelsetabell</h2>
+    <div class="section-divider" style="margin:0 auto 3rem"></div>
+
+    <div class="compare-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Modell</th>
+            <th>Motor</th>
+            <th>Hk</th>
+            <th>0-100 km/h</th>
+            <th>Toppfart</th>
+            <th>Vikt</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>McLaren F1 (BMW V12)</td>
+            <td>6.1L V12</td>
+            <td>627</td>
+            <td>3.2s</td>
+            <td>386 km/h</td>
+            <td>1 138 kg</td>
+          </tr>
+          <tr>
+            <td>M4 CSL</td>
+            <td>3.0L R6 Turbo</td>
+            <td>550</td>
+            <td>3.7s</td>
+            <td>307 km/h</td>
+            <td>1 625 kg</td>
+          </tr>
+          <tr>
+            <td>M5 CS (F90)</td>
+            <td>4.4L V8 BiTurbo</td>
+            <td>635</td>
+            <td>3.0s</td>
+            <td>305 km/h</td>
+            <td>1 825 kg</td>
+          </tr>
+          <tr>
+            <td>M8 Competition</td>
+            <td>4.4L V8 BiTurbo</td>
+            <td>625</td>
+            <td>3.0s</td>
+            <td>305 km/h</td>
+            <td>1 885 kg</td>
+          </tr>
+          <tr>
+            <td>XM Label Red</td>
+            <td>4.4L V8 Hybrid</td>
+            <td>748</td>
+            <td>3.8s</td>
+            <td>290 km/h</td>
+            <td>2 710 kg</td>
+          </tr>
+          <tr>
+            <td>M3 CS (G80)</td>
+            <td>3.0L R6 Turbo</td>
+            <td>550</td>
+            <td>3.4s</td>
+            <td>280 km/h</td>
+            <td>1 680 kg</td>
+          </tr>
+          <tr>
+            <td>i8</td>
+            <td>1.5L R3 + E-motor</td>
+            <td>374</td>
+            <td>4.4s</td>
+            <td>250 km/h</td>
+            <td>1 535 kg</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <svg viewBox="0 0 200 200" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="5"/>
+            <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+            <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+            <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+            <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+          </svg>
+          <span style="font-family:'Bebas Neue';font-size:1.2rem;letter-spacing:.4rem">BMW</span>
+        </div>
+        <p>Sheer Driving Pleasure. Sedan 1916 har vi skapat bilar för dem som älskar att köra.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Utforska</h4>
+        <a href="index.html" class="nav-link" data-page="index.html">Hem</a>
+        <a href="history.html" class="nav-link" data-page="history.html">Historia</a>
+        <a href="best.html" class="nav-link" data-page="best.html">Bästa Bilarna</a>
+        <a href="mpower.html" class="nav-link" data-page="mpower.html">M Power</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 BMW Fan Page — Skapad med passion. Ej affilierad med BMW AG.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

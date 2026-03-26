@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW — M Power</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== SPLASH SCREEN ===== -->
+  <div id="splash">
+    <div class="splash-glow"></div>
+    <div class="splash-logo">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle class="logo-ring" cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="4"/>
+        <circle cx="100" cy="100" r="80" fill="none" stroke="var(--bmw-white)" stroke-width="2" opacity=".3"/>
+        <path class="logo-quarter" d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path class="logo-quarter" d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+        <path class="logo-quarter" d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path class="logo-quarter" d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+      </svg>
+      <div class="splash-text">BMW</div>
+    </div>
+  </div>
+
+  <!-- ===== PAGE TRANSITION ===== -->
+  <div id="pageTransition">
+    <svg class="mini-logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="4"/>
+      <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+      <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+      <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+      <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+    </svg>
+    <span class="transition-text">LADDAR</span>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="mainNav">
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="5"/>
+        <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+        <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+      </svg>
+      <span>BMW</span>
+    </a>
+    <button class="nav-hamburger" aria-label="Meny"><span></span><span></span><span></span></button>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link" data-page="index.html">Hem</a>
+      <a href="history.html" class="nav-link" data-page="history.html">Historia</a>
+      <a href="best.html" class="nav-link" data-page="best.html">Bästa Bilarna</a>
+      <a href="fastest.html" class="nav-link" data-page="fastest.html">Snabbast</a>
+      <a href="mpower.html" class="nav-link" data-page="mpower.html">M Power</a>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <div class="particles-bg"></div>
+    <p class="section-subtitle">Motorsport I Blodet</p>
+    <h1 class="section-title">M Power</h1>
+    <div class="section-divider"></div>
+    <div class="m-colors"><span></span><span></span><span></span></div>
+    <p>BMW M — tre bokstäver som står för mer än 50 år av motorsport, passion och kompromisslös prestanda. Varje M-bil är en förarmaskin utan motstycke.</p>
+  </div>
+
+  <!-- ===== M POWER CONTENT ===== -->
+  <div class="mpower-section">
+
+    <!-- M Info Cards -->
+    <div class="m-grid">
+      <div class="m-card" data-anim>
+        <div class="m-card-icon">
+          <svg width="60" height="60" viewBox="0 0 60 60">
+            <circle cx="30" cy="30" r="28" fill="none" stroke="var(--bmw-blue)" stroke-width="2"/>
+            <text x="30" y="36" text-anchor="middle" fill="var(--bmw-blue-light)" font-family="Bebas Neue" font-size="28">M</text>
+          </svg>
+        </div>
+        <h3>M Division</h3>
+        <p>Grundad 1972 som BMW Motorsport GmbH. Varje M-bil är handbyggd av specialister som lever och andas prestanda. Från M3 till M8 — varje modell är en mästarklass i körglädje.</p>
+      </div>
+      <div class="m-card" data-anim>
+        <div class="m-card-icon">
+          <svg width="60" height="60" viewBox="0 0 60 60">
+            <path d="M10 45 L20 15 L30 35 L40 10 L50 30" stroke="var(--bmw-blue-light)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <circle cx="50" cy="30" r="4" fill="var(--bmw-accent)"/>
+          </svg>
+        </div>
+        <h3>Motorsport DNA</h3>
+        <p>Över 20 F1-säsonger, otaliga DTM-titlar och dominans i sportvagnsracing. Tekniken som utvecklas på banan hamnar direkt i M-bilarna du kan köpa på gatan.</p>
+      </div>
+      <div class="m-card" data-anim>
+        <div class="m-card-icon">
+          <svg width="60" height="60" viewBox="0 0 60 60">
+            <path d="M30 8 L36 22 L52 22 L39 32 L44 46 L30 36 L16 46 L21 32 L8 22 L24 22Z" fill="none" stroke="var(--bmw-blue-light)" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>Innovation</h3>
+        <p>Kolfibertak, adaptiva chassin, aktiva differentialer och nu elektrifiering. BMW M pressar alltid gränserna för vad som är möjligt på fyra hjul.</p>
+      </div>
+      <div class="m-card" data-anim>
+        <div class="m-card-icon">
+          <svg width="60" height="60" viewBox="0 0 60 60">
+            <circle cx="30" cy="30" r="20" fill="none" stroke="var(--bmw-blue)" stroke-width="2"/>
+            <circle cx="30" cy="30" r="12" fill="none" stroke="var(--bmw-blue-light)" stroke-width="1.5"/>
+            <line x1="30" y1="10" x2="30" y2="18" stroke="var(--bmw-accent)" stroke-width="2"/>
+            <line x1="30" y1="30" x2="30" y2="20" stroke="var(--bmw-white)" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="30" y1="30" x2="40" y2="35" stroke="var(--bmw-silver)" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="30" cy="30" r="2.5" fill="var(--bmw-accent)"/>
+          </svg>
+        </div>
+        <h3>Nürburgring Tider</h3>
+        <p>M-bilar sätter ständigt nya rekord på Nordschleife. BMW M4 CSL kör loppet på under 7:20 — snabbare än många renodlade superbilarna.</p>
+      </div>
+      <div class="m-card" data-anim>
+        <div class="m-card-icon">
+          <svg width="60" height="60" viewBox="0 0 60 60">
+            <rect x="10" y="20" width="40" height="25" rx="3" fill="none" stroke="var(--bmw-blue)" stroke-width="2"/>
+            <rect x="22" y="12" width="16" height="8" rx="2" fill="none" stroke="var(--bmw-blue-light)" stroke-width="1.5"/>
+            <line x1="18" y1="28" x2="42" y2="28" stroke="var(--bmw-blue-light)" stroke-width="1.5"/>
+            <line x1="18" y1="34" x2="35" y2="34" stroke="var(--bmw-silver)" stroke-width="1"/>
+            <line x1="18" y1="38" x2="30" y2="38" stroke="var(--bmw-silver)" stroke-width="1"/>
+          </svg>
+        </div>
+        <h3>M Paket</h3>
+        <p>Även "vanliga" BMW-modeller kan få M-behandling med M Sport-paket som ger aggressivare design, sportchassi och M-ratt. Motorsport-känsla för alla.</p>
+      </div>
+      <div class="m-card" data-anim>
+        <div class="m-card-icon">
+          <svg width="60" height="60" viewBox="0 0 60 60">
+            <path d="M15 42 Q15 20 30 15 Q45 20 45 42" fill="none" stroke="var(--bmw-blue)" stroke-width="2"/>
+            <path d="M20 42 Q20 25 30 20 Q40 25 40 42" fill="none" stroke="var(--bmw-blue-light)" stroke-width="1.5"/>
+            <circle cx="30" cy="38" r="3" fill="var(--bmw-accent)"/>
+            <line x1="15" y1="42" x2="45" y2="42" stroke="var(--bmw-silver)" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>Handbyggda Motorer</h3>
+        <p>"En man, en motor" — varje M-motor byggs av en enda tekniker som signerar sitt verk. Denna tradition garanterar perfektion i varje cylinder.</p>
+      </div>
+    </div>
+
+    <!-- ===== M CARS LIST ===== -->
+    <h2 style="text-align:center;font-family:'Bebas Neue',sans-serif;font-size:2.5rem;letter-spacing:.2rem;margin-top:5rem;margin-bottom:.5rem">Alla M-Legenderna</h2>
+    <div class="section-divider" style="margin:0 auto 3rem"></div>
+
+    <div class="m-cars-list">
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW M1</div>
+        <div class="m-car-year">1978–1981</div>
+        <div class="m-car-hp">277 hk</div>
+      </div>
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW M5 (E28)</div>
+        <div class="m-car-year">1985–1988</div>
+        <div class="m-car-hp">286 hk</div>
+      </div>
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW E30 M3</div>
+        <div class="m-car-year">1986–1991</div>
+        <div class="m-car-hp">200 hk</div>
+      </div>
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW Z3 M Coupé</div>
+        <div class="m-car-year">1998–2002</div>
+        <div class="m-car-hp">325 hk</div>
+      </div>
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW E39 M5</div>
+        <div class="m-car-year">1998–2003</div>
+        <div class="m-car-hp">400 hk</div>
+      </div>
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW E46 M3 CSL</div>
+        <div class="m-car-year">2003–2004</div>
+        <div class="m-car-hp">360 hk</div>
+      </div>
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW E60 M5 (V10)</div>
+        <div class="m-car-year">2005–2010</div>
+        <div class="m-car-hp">507 hk</div>
+      </div>
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW M3 GTS (E92)</div>
+        <div class="m-car-year">2010–2011</div>
+        <div class="m-car-hp">450 hk</div>
+      </div>
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW M4 CSL (G82)</div>
+        <div class="m-car-year">2022–2023</div>
+        <div class="m-car-hp">550 hk</div>
+      </div>
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW M5 CS (F90)</div>
+        <div class="m-car-year">2022–2023</div>
+        <div class="m-car-hp">635 hk</div>
+      </div>
+      <div class="m-car-row" data-anim>
+        <div class="m-stripe"><span></span><span></span><span></span></div>
+        <div class="m-car-name">BMW XM Label Red</div>
+        <div class="m-car-year">2023–</div>
+        <div class="m-car-hp">748 hk</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <svg viewBox="0 0 200 200" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="5"/>
+            <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+            <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+            <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+            <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+          </svg>
+          <span style="font-family:'Bebas Neue';font-size:1.2rem;letter-spacing:.4rem">BMW</span>
+        </div>
+        <p>Sheer Driving Pleasure. Sedan 1916 har vi skapat bilar för dem som älskar att köra.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Utforska</h4>
+        <a href="index.html" class="nav-link" data-page="index.html">Hem</a>
+        <a href="history.html" class="nav-link" data-page="history.html">Historia</a>
+        <a href="best.html" class="nav-link" data-page="best.html">Bästa Bilarna</a>
+        <a href="fastest.html" class="nav-link" data-page="fastest.html">Snabbast</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 BMW Fan Page — Skapad med passion. Ej affilierad med BMW AG.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

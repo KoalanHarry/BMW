@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW — Historia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== SPLASH SCREEN ===== -->
+  <div id="splash">
+    <div class="splash-glow"></div>
+    <div class="splash-logo">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle class="logo-ring" cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="4"/>
+        <circle cx="100" cy="100" r="80" fill="none" stroke="var(--bmw-white)" stroke-width="2" opacity=".3"/>
+        <path class="logo-quarter" d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path class="logo-quarter" d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+        <path class="logo-quarter" d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path class="logo-quarter" d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+      </svg>
+      <div class="splash-text">BMW</div>
+    </div>
+  </div>
+
+  <!-- ===== PAGE TRANSITION ===== -->
+  <div id="pageTransition">
+    <svg class="mini-logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="4"/>
+      <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+      <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+      <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+      <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+    </svg>
+    <span class="transition-text">LADDAR</span>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="mainNav">
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="5"/>
+        <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+        <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+        <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+      </svg>
+      <span>BMW</span>
+    </a>
+    <button class="nav-hamburger" aria-label="Meny"><span></span><span></span><span></span></button>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link" data-page="index.html">Hem</a>
+      <a href="history.html" class="nav-link" data-page="history.html">Historia</a>
+      <a href="best.html" class="nav-link" data-page="best.html">Bästa Bilarna</a>
+      <a href="fastest.html" class="nav-link" data-page="fastest.html">Snabbast</a>
+      <a href="mpower.html" class="nav-link" data-page="mpower.html">M Power</a>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <div class="particles-bg"></div>
+    <p class="section-subtitle">Över 100 År Av Innovation</p>
+    <h1 class="section-title">BMW:s Historia</h1>
+    <div class="section-divider"></div>
+    <p>Från flygplansmotorer under första världskriget till elektriska superbilsdrömmar — en resa genom mer än ett sekel av ingenjörskonst.</p>
+  </div>
+
+  <!-- ===== TIMELINE ===== -->
+  <div class="history-section">
+    <div class="timeline">
+      <div class="timeline-item" data-anim>
+        <div class="timeline-content">
+          <div class="timeline-year">1916</div>
+          <h3>Grundandet</h3>
+          <p>BMW grundades som Bayerische Motoren Werke i München, Tyskland. Ursprungligen tillverkade de flygplansmotorer under första världskriget — den ikoniska logotypen symboliserar en snurrande propeller mot blå himmel.</p>
+        </div>
+        <div class="timeline-dot" style="top:50%"></div>
+      </div>
+
+      <div class="timeline-item" data-anim>
+        <div class="timeline-content">
+          <div class="timeline-year">1923</div>
+          <h3>Första Motorcykeln — R32</h3>
+          <p>Innan bilarna kom motorcyklarna. BMW R32 med sin boxermotor och kardandrift satte standarden. Samma grundlayout används fortfarande i BMW:s motorcyklar idag — 100 år senare.</p>
+        </div>
+        <div class="timeline-dot" style="top:50%"></div>
+      </div>
+
+      <div class="timeline-item" data-anim>
+        <div class="timeline-content">
+          <div class="timeline-year">1936</div>
+          <h3>BMW 328 — Racinglegenden</h3>
+          <p>BMW 328 revolutionerade sportbilsvärlden. Med sin aerodynamiska design och avancerade sexcylindriga motor dominerade den racingbanorna och satte standarden för framtida BMW-sportbilar.</p>
+        </div>
+        <div class="timeline-dot" style="top:50%"></div>
+      </div>
+
+      <div class="timeline-item" data-anim>
+        <div class="timeline-content">
+          <div class="timeline-year">1959</div>
+          <h3>Nära Konkurs — Quandt-räddningen</h3>
+          <p>BMW var på randen av konkurs och hotades av ett uppköp från Mercedes-Benz. Familjen Quandt klev in som storägare och räddade företaget — en vändpunkt som formade BMW:s framtid för alltid.</p>
+        </div>
+        <div class="timeline-dot" style="top:50%"></div>
+      </div>
+
+      <div class="timeline-item" data-anim>
+        <div class="timeline-content">
+          <div class="timeline-year">1962</div>
+          <h3>"Neue Klasse" Eran</h3>
+          <p>Den nya klassen av sportiga sedaner räddade BMW:s ekonomi. Modeller som 1500 och 2002 definierade BMW:s identitet som tillverkare av "den ultimata körmaskinen" och byggde varumärket vi känner idag.</p>
+        </div>
+        <div class="timeline-dot" style="top:50%"></div>
+      </div>
+
+      <div class="timeline-item" data-anim>
+        <div class="timeline-content">
+          <div class="timeline-year">1972</div>
+          <h3>M Division Föds</h3>
+          <p>BMW Motorsport GmbH grundades och gav världen legendariska M-bilar. Första uppdraget: bygga racingbilar. Resultat: en av de mest ikoniska motorsportdivisionerna någonsin.</p>
+        </div>
+        <div class="timeline-dot" style="top:50%"></div>
+      </div>
+
+      <div class="timeline-item" data-anim>
+        <div class="timeline-content">
+          <div class="timeline-year">1978</div>
+          <h3>BMW M1 — Första Superbilen</h3>
+          <p>Designad av Giugiaro, byggd med motorsport-DNA. BMW M1 var märkets enda mittmotorsuperbil och bara 453 exemplar byggdes. Idag en av de mest eftertraktade samlarbilar som finns.</p>
+        </div>
+        <div class="timeline-dot" style="top:50%"></div>
+      </div>
+
+      <div class="timeline-item" data-anim>
+        <div class="timeline-content">
+          <div class="timeline-year">1986</div>
+          <h3>E30 M3 — Rallykungen</h3>
+          <p>Den första BMW M3 förändrade allt. Byggd för homologering i touring car-racing, blev den en legend på både bana och gata. Fortfarande betraktas den som en av de bästa sportbilarna genom tiderna.</p>
+        </div>
+        <div class="timeline-dot" style="top:50%"></div>
+      </div>
+
+      <div class="timeline-item" data-anim>
+        <div class="timeline-content">
+          <div class="timeline-year">2013</div>
+          <h3>BMW i — Elektrisk Framtid</h3>
+          <p>Med lanseringen av BMW i3 och i8 tog BMW steget in i den elektriska framtiden. Kolfiberkaross, hållbar produktion och banbrytande design visade vägen för hela bilindustrin.</p>
+        </div>
+        <div class="timeline-dot" style="top:50%"></div>
+      </div>
+
+      <div class="timeline-item" data-anim>
+        <div class="timeline-content">
+          <div class="timeline-year">2025</div>
+          <h3>Neue Klasse — Nästa Generation</h3>
+          <p>BMW:s "Neue Klasse"-plattform representerar nästa språng med helt ny elbilsarkitektur, revolutionerande batteriteknik och en ny designfilosofi som hyllar arvet men blickar framåt.</p>
+        </div>
+        <div class="timeline-dot" style="top:50%"></div>
+      </div>
+    </div>
+
+    <!-- Era Summary Cards -->
+    <h2 style="text-align:center;font-family:'Bebas Neue',sans-serif;font-size:2.5rem;letter-spacing:.2rem;margin-top:5rem;margin-bottom:.5rem">Eror & Epoker</h2>
+    <div class="section-divider" style="margin:0 auto 3rem"></div>
+
+    <div class="era-grid">
+      <div class="era-card" data-anim>
+        <h3>Flyg & Motor (1916–1928)</h3>
+        <p>Flygplansmotorer, motorcyklar och de allra första experimenten med biltillverkning. Grunden för BMW:s ingenjörskultur lades under dessa tidiga år.</p>
+      </div>
+      <div class="era-card" data-anim>
+        <h3>Sportbilspionjär (1930–1960)</h3>
+        <p>BMW 328 dominerade racingbanorna. Kriget avbröt allt, men återuppbyggnaden skapade en ny beslutsamhet att bli bäst inom sportiga personbilar.</p>
+      </div>
+      <div class="era-card" data-anim>
+        <h3>Körmaskinens Födelse (1962–1990)</h3>
+        <p>Neue Klasse, 2002, E30 M3 — detta var decennierna som definierade BMW. "The Ultimate Driving Machine" blev mer än en slogan; det blev en filosofi.</p>
+      </div>
+      <div class="era-card" data-anim>
+        <h3>Global Dominans (1990–2012)</h3>
+        <p>E46, E39 M5, Z4, X5 — BMW expanderade i alla segment och blev en av världens mest värdefulla bilmärken. Motorsport-DNA i varje modell.</p>
+      </div>
+      <div class="era-card" data-anim>
+        <h3>Elektrisk Revolution (2013–Nu)</h3>
+        <p>BMW i, iX, i4 och den kommande Neue Klasse-plattformen. BMW visar att elektrifiering och körglädje inte bara kan samexistera — de kan förstärka varandra.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <svg viewBox="0 0 200 200" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="95" fill="none" stroke="var(--bmw-white)" stroke-width="5"/>
+            <path d="M100 20 A80 80 0 0 1 180 100 L100 100Z" fill="var(--bmw-blue)"/>
+            <path d="M180 100 A80 80 0 0 1 100 180 L100 100Z" fill="var(--bmw-white)"/>
+            <path d="M100 180 A80 80 0 0 1 20 100 L100 100Z" fill="var(--bmw-blue)"/>
+            <path d="M20 100 A80 80 0 0 1 100 20 L100 100Z" fill="var(--bmw-white)"/>
+          </svg>
+          <span style="font-family:'Bebas Neue';font-size:1.2rem;letter-spacing:.4rem">BMW</span>
+        </div>
+        <p>Sheer Driving Pleasure. Sedan 1916 har vi skapat bilar för dem som älskar att köra.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Utforska</h4>
+        <a href="index.html" class="nav-link" data-page="index.html">Hem</a>
+        <a href="best.html" class="nav-link" data-page="best.html">Bästa Bilarna</a>
+        <a href="fastest.html" class="nav-link" data-page="fastest.html">Snabbast</a>
+        <a href="mpower.html" class="nav-link" data-page="mpower.html">M Power</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 BMW Fan Page — Skapad med passion. Ej affilierad med BMW AG.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

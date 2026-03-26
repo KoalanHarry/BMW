@@ -1,0 +1,640 @@
+/* ============================================================
+   BMW — THE ULTIMATE DRIVING MACHINE
+   Global Stylesheet
+   ============================================================ */
+
+/* ===== RESET & VARIABLES ===== */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bmw-blue:#0066B1;
+  --bmw-blue-dark:#004A80;
+  --bmw-blue-light:#1C8FE0;
+  --bmw-white:#FFFFFF;
+  --bmw-black:#0A0A0A;
+  --bmw-gray:#1A1A1A;
+  --bmw-gray-mid:#2A2A2A;
+  --bmw-silver:#C0C0C0;
+  --bmw-accent:#00D4FF;
+  --m-blue:#0066B1;
+  --m-red:#DA020E;
+  --m-orange:#EB7600;
+  --transition:cubic-bezier(.25,.1,.25,1);
+}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{
+  font-family:'Montserrat',sans-serif;
+  background:var(--bmw-black);
+  color:var(--bmw-white);
+  overflow-x:hidden;
+  min-height:100vh;
+}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:var(--bmw-black)}
+::-webkit-scrollbar-thumb{background:var(--bmw-blue);border-radius:4px}
+::-webkit-scrollbar-thumb:hover{background:var(--bmw-blue-light)}
+
+
+/* ============================================================
+   SPLASH / LOGO ANIMATION
+   ============================================================ */
+#splash{
+  position:fixed;inset:0;z-index:10000;
+  background:var(--bmw-black);
+  display:flex;align-items:center;justify-content:center;
+  transition:opacity .6s ease,visibility .6s ease;
+}
+#splash.hidden{opacity:0;visibility:hidden;pointer-events:none}
+
+.splash-logo{width:200px;height:200px;position:relative}
+.splash-logo svg{width:100%;height:100%}
+
+.logo-ring{
+  stroke-dasharray:628;stroke-dashoffset:628;
+  animation:drawRing 1.2s var(--transition) forwards;
+}
+@keyframes drawRing{to{stroke-dashoffset:0}}
+
+.logo-quarter{opacity:0;animation:fadeQuarter .4s ease forwards}
+.logo-quarter:nth-child(2){animation-delay:.6s}
+.logo-quarter:nth-child(3){animation-delay:.75s}
+.logo-quarter:nth-child(4){animation-delay:.9s}
+.logo-quarter:nth-child(5){animation-delay:1.05s}
+@keyframes fadeQuarter{to{opacity:1}}
+
+.splash-text{
+  position:absolute;bottom:-50px;left:50%;transform:translateX(-50%);
+  font-family:'Bebas Neue',sans-serif;font-size:3rem;letter-spacing:1.2rem;
+  opacity:0;animation:slideUpText .6s ease 1.2s forwards;
+  background:linear-gradient(90deg,var(--bmw-blue-light),var(--bmw-white));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+@keyframes slideUpText{to{opacity:1;transform:translateX(-50%) translateY(-10px)}}
+
+.splash-glow{
+  position:absolute;width:300px;height:300px;
+  background:radial-gradient(circle,rgba(0,102,177,.4) 0%,transparent 70%);
+  border-radius:50%;animation:pulseGlow 2s ease-in-out infinite;
+}
+@keyframes pulseGlow{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(1.3);opacity:.8}}
+
+
+/* ============================================================
+   PAGE TRANSITION OVERLAY
+   ============================================================ */
+#pageTransition{
+  position:fixed;inset:0;z-index:9999;
+  background:var(--bmw-black);
+  display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:1.5rem;
+  opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .3s ease;
+}
+#pageTransition.active{opacity:1;visibility:visible;pointer-events:all}
+#pageTransition .mini-logo{width:80px;height:80px;animation:spinLogo .8s linear infinite}
+@keyframes spinLogo{to{transform:rotate(360deg)}}
+.transition-text{
+  font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:.5rem;
+  color:var(--bmw-blue-light);opacity:.6;
+}
+
+
+/* ============================================================
+   NAVIGATION
+   ============================================================ */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:1rem 3rem;
+  display:flex;align-items:center;justify-content:space-between;
+  background:linear-gradient(180deg,rgba(10,10,10,.95) 0%,rgba(10,10,10,0) 100%);
+  backdrop-filter:blur(10px);
+  transition:all .4s ease;
+}
+nav.scrolled{background:rgba(10,10,10,.97);box-shadow:0 2px 40px rgba(0,102,177,.15)}
+
+.nav-logo{display:flex;align-items:center;gap:.8rem;cursor:pointer}
+.nav-logo svg{width:44px;height:44px;transition:transform .4s ease}
+.nav-logo:hover svg{transform:rotate(180deg)}
+.nav-logo span{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;letter-spacing:.5rem}
+
+.nav-links{display:flex;gap:2.5rem;align-items:center}
+.nav-links a{
+  font-size:.8rem;font-weight:600;letter-spacing:.15rem;text-transform:uppercase;
+  position:relative;padding:.5rem 0;transition:color .3s ease;
+}
+.nav-links a::after{
+  content:'';position:absolute;bottom:0;left:0;width:0;height:2px;
+  background:var(--bmw-blue-light);transition:width .3s ease;
+}
+.nav-links a:hover{color:var(--bmw-blue-light)}
+.nav-links a:hover::after{width:100%}
+.nav-links a.active{color:var(--bmw-blue-light)}
+.nav-links a.active::after{width:100%}
+
+/* Mobile hamburger */
+.nav-hamburger{
+  display:none;flex-direction:column;gap:5px;cursor:pointer;
+  background:none;border:none;padding:.5rem;
+}
+.nav-hamburger span{
+  width:24px;height:2px;background:var(--bmw-white);
+  transition:all .3s ease;display:block;
+}
+
+
+/* ============================================================
+   SHARED SECTION STYLES
+   ============================================================ */
+section{min-height:100vh;position:relative;overflow:hidden}
+.section-title{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(3rem,8vw,7rem);
+  letter-spacing:.3rem;line-height:1;
+}
+.section-subtitle{
+  font-size:.85rem;font-weight:500;letter-spacing:.25rem;text-transform:uppercase;
+  color:var(--bmw-blue-light);margin-bottom:1rem;
+}
+.section-divider{
+  width:80px;height:3px;
+  background:linear-gradient(90deg,var(--bmw-blue),var(--bmw-blue-light));
+  margin:1.5rem 0;
+}
+
+/* Page-level hero banner for sub-pages */
+.page-hero{
+  min-height:50vh;display:flex;align-items:center;justify-content:center;
+  flex-direction:column;text-align:center;padding:8rem 5% 4rem;
+  position:relative;
+}
+.page-hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 50% 80%,rgba(0,102,177,.15),transparent 60%);
+  pointer-events:none;
+}
+.page-hero .section-divider{margin:1.5rem auto}
+.page-hero p{
+  max-width:600px;font-size:1rem;line-height:1.8;
+  color:var(--bmw-silver);margin-top:1rem;
+}
+
+/* Particles background */
+.particles-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.particle{
+  position:absolute;width:3px;height:3px;
+  background:var(--bmw-blue-light);border-radius:50%;
+  animation:drift linear infinite;opacity:.3;
+}
+@keyframes drift{
+  0%{transform:translateY(100vh) translateX(0);opacity:0}
+  10%{opacity:.5}90%{opacity:.5}
+  100%{transform:translateY(-100px) translateX(50px);opacity:0}
+}
+
+
+/* ============================================================
+   HERO (index.html)
+   ============================================================ */
+#hero{
+  display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(ellipse at 70% 50%,rgba(0,102,177,.12) 0%,transparent 60%),var(--bmw-black);
+  padding:0 5%;position:relative;
+}
+.hero-content{max-width:600px;z-index:2}
+.hero-content .section-subtitle{animation:fadeInUp .8s ease .3s both}
+.hero-content .section-title{animation:fadeInUp .8s ease .5s both}
+.hero-content p{
+  font-size:1.05rem;line-height:1.8;color:var(--bmw-silver);
+  margin:1.5rem 0 2rem;animation:fadeInUp .8s ease .7s both;
+}
+
+.hero-cta{
+  display:inline-flex;align-items:center;gap:.8rem;
+  padding:1rem 2.5rem;
+  background:linear-gradient(135deg,var(--bmw-blue),var(--bmw-blue-light));
+  border:none;color:#fff;font-family:'Montserrat',sans-serif;
+  font-weight:700;font-size:.85rem;letter-spacing:.15rem;text-transform:uppercase;
+  cursor:pointer;position:relative;overflow:hidden;
+  animation:fadeInUp .8s ease .9s both;
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.hero-cta:hover{transform:translateY(-3px);box-shadow:0 10px 40px rgba(0,102,177,.4)}
+.hero-cta::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);
+  transform:translateX(-100%);transition:transform .6s ease;
+}
+.hero-cta:hover::after{transform:translateX(100%)}
+
+/* Hero SVG Car */
+.hero-car-wrap{
+  position:relative;width:55%;display:flex;align-items:center;justify-content:center;
+}
+.car-stage{
+  width:100%;max-width:700px;aspect-ratio:16/10;
+  perspective:1200px;position:relative;
+}
+.car-3d{
+  width:100%;height:100%;position:relative;
+  transform-style:preserve-3d;
+  animation:floatCar 4s ease-in-out infinite;
+}
+@keyframes floatCar{0%,100%{transform:translateY(0) rotateY(0deg)}50%{transform:translateY(-15px) rotateY(5deg)}}
+.car-image{
+  width:100%;height:100%;object-fit:contain;
+  filter:drop-shadow(0 30px 60px rgba(0,102,177,.3));
+  animation:fadeInRight 1s ease .5s both;
+}
+.car-shadow{
+  position:absolute;bottom:-20px;left:10%;right:10%;height:40px;
+  background:radial-gradient(ellipse,rgba(0,102,177,.3) 0%,transparent 70%);
+  animation:pulseShadow 4s ease-in-out infinite;
+}
+@keyframes pulseShadow{0%,100%{transform:scaleX(1);opacity:.5}50%{transform:scaleX(.85);opacity:.3}}
+
+/* Hero stats strip */
+.hero-stats{
+  display:flex;gap:3rem;margin-top:2.5rem;
+  animation:fadeInUp .8s ease 1.1s both;
+}
+.hero-stat{text-align:center}
+.hero-stat-value{
+  font-family:'Bebas Neue',sans-serif;font-size:2.2rem;
+  color:var(--bmw-blue-light);line-height:1;
+}
+.hero-stat-label{
+  font-size:.65rem;text-transform:uppercase;letter-spacing:.15rem;
+  color:var(--bmw-silver);margin-top:.3rem;
+}
+
+
+/* ============================================================
+   HISTORY (history.html)
+   ============================================================ */
+.history-section{
+  padding:4rem 5% 8rem;
+  background:linear-gradient(180deg,var(--bmw-black) 0%,var(--bmw-gray) 50%,var(--bmw-black) 100%);
+}
+
+.timeline{position:relative;max-width:1100px;margin:0 auto}
+.timeline::before{
+  content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;
+  background:linear-gradient(180deg,transparent,var(--bmw-blue),var(--bmw-blue-light),var(--bmw-blue),transparent);
+  transform:translateX(-50%);
+}
+
+.timeline-item{
+  display:flex;align-items:center;margin-bottom:4rem;
+  opacity:0;transform:translateY(40px);transition:all .8s var(--transition);
+}
+.timeline-item.visible{opacity:1;transform:translateY(0)}
+.timeline-item:nth-child(even){flex-direction:row-reverse}
+
+.timeline-content{
+  width:45%;padding:2rem;
+  background:linear-gradient(135deg,rgba(255,255,255,.03),rgba(255,255,255,.01));
+  border:1px solid rgba(255,255,255,.06);
+  backdrop-filter:blur(10px);
+  position:relative;
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.timeline-content:hover{
+  transform:translateY(-5px);
+  box-shadow:0 20px 60px rgba(0,102,177,.15);
+  border-color:rgba(0,102,177,.3);
+}
+
+.timeline-year{
+  font-family:'Bebas Neue',sans-serif;font-size:3.5rem;
+  background:linear-gradient(135deg,var(--bmw-blue-light),var(--bmw-accent));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  line-height:1;margin-bottom:.5rem;
+}
+.timeline-content h3{font-size:1.1rem;font-weight:700;margin-bottom:.8rem}
+.timeline-content p{font-size:.9rem;line-height:1.7;color:var(--bmw-silver)}
+
+.timeline-dot{
+  width:16px;height:16px;
+  background:var(--bmw-blue);border:3px solid var(--bmw-blue-light);
+  border-radius:50%;position:absolute;
+  left:50%;transform:translateX(-50%);
+  box-shadow:0 0 20px rgba(0,102,177,.5);
+  z-index:2;
+}
+
+/* Era cards below timeline */
+.era-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:2rem;max-width:1100px;margin:4rem auto 0;
+}
+.era-card{
+  padding:2rem;
+  background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));
+  border:1px solid rgba(255,255,255,.06);
+  opacity:0;transform:translateY(30px);transition:all .8s var(--transition);
+}
+.era-card.visible{opacity:1;transform:translateY(0)}
+.era-card:hover{border-color:rgba(0,102,177,.3);transform:translateY(-4px)}
+.era-card h3{
+  font-family:'Bebas Neue',sans-serif;font-size:1.4rem;
+  color:var(--bmw-blue-light);margin-bottom:.6rem;
+}
+.era-card p{font-size:.85rem;line-height:1.7;color:var(--bmw-silver)}
+
+
+/* ============================================================
+   BEST CARS (best.html)
+   ============================================================ */
+.best-section{padding:4rem 5% 8rem;position:relative}
+.best-section::before{
+  content:'';position:absolute;top:0;right:0;width:50%;height:50%;
+  background:radial-gradient(circle at top right,rgba(0,102,177,.1),transparent 60%);
+  pointer-events:none;
+}
+
+/* 3D Carousel */
+.showcase-3d{
+  max-width:800px;margin:0 auto 5rem;
+  perspective:1000px;position:relative;
+}
+.car-carousel{
+  width:100%;height:350px;position:relative;
+  transform-style:preserve-3d;
+}
+.carousel-car{
+  position:absolute;inset:0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  opacity:0;transform:rotateY(90deg) scale(.8);
+  transition:all .8s var(--transition);
+  pointer-events:none;
+}
+.carousel-car.active{opacity:1;transform:rotateY(0) scale(1);pointer-events:all}
+.carousel-car .car-emoji{
+  font-size:8rem;
+  filter:drop-shadow(0 20px 40px rgba(0,102,177,.4));
+  animation:hoverCar 3s ease-in-out infinite;
+}
+@keyframes hoverCar{0%,100%{transform:translateY(0) rotateY(-5deg)}50%{transform:translateY(-10px) rotateY(5deg)}}
+.carousel-car h3{
+  font-family:'Bebas Neue',sans-serif;font-size:2rem;
+  margin-top:1rem;letter-spacing:.1rem;
+}
+.carousel-controls{display:flex;justify-content:center;gap:1rem;margin-top:2rem}
+.carousel-btn{
+  width:50px;height:50px;border-radius:50%;border:2px solid var(--bmw-blue);
+  background:transparent;color:var(--bmw-white);font-size:1.2rem;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+  transition:all .3s ease;
+}
+.carousel-btn:hover{background:var(--bmw-blue);box-shadow:0 0 20px rgba(0,102,177,.5)}
+.carousel-dots{display:flex;justify-content:center;gap:.5rem;margin-top:1.5rem}
+.carousel-dot{
+  width:8px;height:8px;border-radius:50%;
+  background:rgba(255,255,255,.2);cursor:pointer;
+  transition:all .3s ease;
+}
+.carousel-dot.active{background:var(--bmw-blue-light);transform:scale(1.3)}
+
+/* Car Cards Grid */
+.cars-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+  gap:2rem;max-width:1200px;margin:0 auto;
+}
+.car-card{
+  background:linear-gradient(160deg,var(--bmw-gray-mid),var(--bmw-gray));
+  border:1px solid rgba(255,255,255,.05);
+  overflow:hidden;position:relative;
+  opacity:0;transform:translateY(50px);transition:all .8s var(--transition);
+  cursor:pointer;
+}
+.car-card.visible{opacity:1;transform:translateY(0)}
+.car-card:hover{transform:translateY(-8px);border-color:rgba(0,102,177,.4)}
+.car-card:hover .car-card-image{transform:scale(1.05) rotateY(5deg)}
+.car-card:hover .car-card-glow{opacity:1}
+
+.car-card-image-wrap{
+  height:220px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,rgba(0,102,177,.08),transparent);
+  overflow:hidden;perspective:800px;position:relative;
+}
+.car-card-image{
+  transition:transform .6s var(--transition);
+  transform-style:preserve-3d;
+}
+.car-card-glow{
+  position:absolute;bottom:0;left:0;right:0;height:60%;
+  background:linear-gradient(0deg,rgba(0,102,177,.15),transparent);
+  opacity:0;transition:opacity .4s ease;
+}
+.car-card-info{padding:1.5rem 2rem 2rem}
+.car-card-badge{
+  display:inline-block;padding:.3rem .8rem;
+  background:rgba(0,102,177,.2);color:var(--bmw-blue-light);
+  font-size:.7rem;font-weight:700;letter-spacing:.1rem;text-transform:uppercase;
+  margin-bottom:.8rem;
+}
+.car-card-info h3{
+  font-family:'Bebas Neue',sans-serif;font-size:1.8rem;
+  letter-spacing:.1rem;margin-bottom:.5rem;
+}
+.car-card-info p{font-size:.85rem;line-height:1.6;color:var(--bmw-silver);margin-bottom:1rem}
+.car-specs{display:flex;gap:1.5rem;flex-wrap:wrap}
+.car-spec{text-align:center}
+.car-spec-value{font-family:'Bebas Neue',sans-serif;font-size:1.4rem;color:var(--bmw-blue-light)}
+.car-spec-label{font-size:.65rem;text-transform:uppercase;letter-spacing:.1rem;color:var(--bmw-silver)}
+
+
+/* ============================================================
+   FASTEST (fastest.html)
+   ============================================================ */
+.fastest-section{
+  padding:4rem 5% 8rem;
+  background:linear-gradient(180deg,var(--bmw-black),var(--bmw-gray) 40%,var(--bmw-black));
+}
+
+.speed-list{max-width:900px;margin:0 auto}
+.speed-item{
+  display:flex;align-items:center;gap:2rem;
+  padding:2rem;margin-bottom:1rem;
+  background:linear-gradient(90deg,rgba(255,255,255,.02),rgba(0,102,177,.05));
+  border:1px solid rgba(255,255,255,.04);
+  position:relative;overflow:hidden;
+  opacity:0;transform:translateX(-40px);transition:all .8s var(--transition);
+}
+.speed-item.visible{opacity:1;transform:translateX(0)}
+.speed-item:hover{border-color:rgba(0,102,177,.3)}
+.speed-item:hover .speed-bar-fill{filter:brightness(1.3)}
+
+.speed-rank{
+  font-family:'Bebas Neue',sans-serif;font-size:3.5rem;
+  color:rgba(255,255,255,.08);line-height:1;min-width:60px;text-align:center;
+}
+.speed-info{flex:1}
+.speed-info h3{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:.05rem;margin-bottom:.3rem}
+.speed-info p{font-size:.8rem;color:var(--bmw-silver)}
+.speed-bar{
+  height:4px;background:rgba(255,255,255,.05);
+  margin-top:.8rem;overflow:hidden;border-radius:2px;
+}
+.speed-bar-fill{
+  height:100%;border-radius:2px;
+  background:linear-gradient(90deg,var(--bmw-blue),var(--bmw-accent));
+  width:0;transition:width 1.5s var(--transition);
+}
+.speed-item.visible .speed-bar-fill{width:var(--speed)}
+.speed-value{
+  font-family:'Bebas Neue',sans-serif;font-size:2rem;
+  color:var(--bmw-blue-light);min-width:140px;text-align:right;
+}
+
+/* Comparison table */
+.compare-table{
+  max-width:900px;margin:4rem auto 0;
+  border:1px solid rgba(255,255,255,.06);
+  overflow-x:auto;
+}
+.compare-table table{width:100%;border-collapse:collapse}
+.compare-table th{
+  padding:1rem 1.5rem;text-align:left;
+  font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:.1rem;
+  background:rgba(0,102,177,.1);color:var(--bmw-blue-light);
+  border-bottom:2px solid rgba(0,102,177,.3);
+}
+.compare-table td{
+  padding:1rem 1.5rem;font-size:.85rem;color:var(--bmw-silver);
+  border-bottom:1px solid rgba(255,255,255,.04);
+}
+.compare-table tr:hover td{background:rgba(0,102,177,.05)}
+
+
+/* ============================================================
+   M POWER (mpower.html)
+   ============================================================ */
+.mpower-section{
+  padding:4rem 5% 8rem;position:relative;
+  background:radial-gradient(ellipse at center,rgba(0,102,177,.08),transparent 60%);
+}
+
+.m-colors{
+  display:flex;justify-content:center;gap:4px;margin:2rem auto;
+  width:200px;height:6px;
+}
+.m-colors span{flex:1;border-radius:3px}
+.m-colors span:nth-child(1){background:var(--m-blue)}
+.m-colors span:nth-child(2){background:var(--m-red)}
+.m-colors span:nth-child(3){background:var(--m-orange)}
+
+.m-stripe{display:flex;gap:0;height:4px;width:60px}
+.m-stripe span{width:20px;height:100%}
+.m-stripe span:nth-child(1){background:var(--m-blue)}
+.m-stripe span:nth-child(2){background:var(--m-red)}
+.m-stripe span:nth-child(3){background:var(--m-orange)}
+
+.m-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:2rem;max-width:1100px;margin:0 auto;
+}
+.m-card{
+  padding:2.5rem;text-align:center;
+  background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));
+  border:1px solid rgba(255,255,255,.06);
+  opacity:0;transform:scale(.9);transition:all .8s var(--transition);
+}
+.m-card.visible{opacity:1;transform:scale(1)}
+.m-card:hover{border-color:rgba(0,102,177,.4);transform:translateY(-5px)}
+.m-card-icon{font-size:3rem;margin-bottom:1.5rem}
+.m-card h3{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;letter-spacing:.05rem;margin-bottom:.8rem}
+.m-card p{font-size:.85rem;line-height:1.7;color:var(--bmw-silver)}
+
+/* M Cars timeline */
+.m-cars-list{
+  max-width:900px;margin:5rem auto 0;
+  display:flex;flex-direction:column;gap:1.5rem;
+}
+.m-car-row{
+  display:flex;align-items:center;gap:2rem;padding:1.5rem 2rem;
+  background:linear-gradient(90deg,rgba(255,255,255,.02),rgba(0,102,177,.04));
+  border:1px solid rgba(255,255,255,.04);
+  opacity:0;transform:translateX(-30px);transition:all .8s var(--transition);
+}
+.m-car-row.visible{opacity:1;transform:translateX(0)}
+.m-car-row:hover{border-color:rgba(0,102,177,.3)}
+.m-car-row .m-stripe{margin-right:1rem}
+.m-car-name{
+  font-family:'Bebas Neue',sans-serif;font-size:1.4rem;flex:1;
+}
+.m-car-hp{
+  font-family:'Bebas Neue',sans-serif;font-size:1.6rem;
+  color:var(--bmw-blue-light);
+}
+.m-car-year{font-size:.75rem;color:var(--bmw-silver);letter-spacing:.1rem}
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer{
+  padding:4rem 5% 2rem;
+  border-top:1px solid rgba(255,255,255,.06);
+  background:var(--bmw-black);
+}
+.footer-top{
+  display:flex;justify-content:space-between;align-items:start;
+  flex-wrap:wrap;gap:3rem;margin-bottom:3rem;
+}
+.footer-brand .nav-logo{margin-bottom:1rem}
+.footer-brand p{font-size:.85rem;color:var(--bmw-silver);max-width:300px;line-height:1.6}
+.footer-col h4{
+  font-size:.75rem;font-weight:700;letter-spacing:.2rem;text-transform:uppercase;
+  color:var(--bmw-blue-light);margin-bottom:1rem;
+}
+.footer-col a{display:block;font-size:.85rem;color:var(--bmw-silver);padding:.3rem 0;transition:color .3s}
+.footer-col a:hover{color:var(--bmw-white)}
+.footer-bottom{
+  text-align:center;padding-top:2rem;
+  border-top:1px solid rgba(255,255,255,.04);
+  font-size:.75rem;color:rgba(255,255,255,.3);
+}
+
+
+/* ============================================================
+   SHARED ANIMATIONS
+   ============================================================ */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInRight{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:translateX(0)}}
+@keyframes fadeInLeft{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:translateX(0)}}
+@keyframes scaleIn{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media(max-width:900px){
+  #hero{flex-direction:column;text-align:center;padding:8rem 5% 4rem}
+  .hero-content{max-width:100%}
+  .hero-car-wrap{width:100%;margin-top:2rem}
+  .hero-stats{justify-content:center}
+
+  .timeline::before{left:20px}
+  .timeline-item,.timeline-item:nth-child(even){flex-direction:column;align-items:flex-start;padding-left:50px}
+  .timeline-content{width:100%}
+  .timeline-dot{left:20px!important}
+
+  nav{padding:1rem 1.5rem}
+  .nav-links{
+    display:none;position:fixed;inset:0;
+    flex-direction:column;justify-content:center;align-items:center;
+    background:rgba(10,10,10,.98);gap:2rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{font-size:1.2rem}
+  .nav-hamburger{display:flex}
+
+  .speed-item{flex-direction:column;text-align:center;gap:1rem}
+  .speed-value{min-width:auto}
+
+  .m-car-row{flex-direction:column;text-align:center;gap:.5rem}
+}
